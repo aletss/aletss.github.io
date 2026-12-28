@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aletss | Proyectos y Herramientas</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col justify-between selection:bg-emerald-500 selection:text-white">
+
+    <!-- Header / Profile Section -->
+    <header class="w-full max-w-md mx-auto px-6 pt-12 pb-6 text-center">
+        <!-- Avatar Personalizable / Logo -->
+        <div class="relative inline-block mb-4">
+            <div class="w-20 h-20 rounded-full bg-gradient-to-tr from-emerald-500 to-teal-400 p-1 shadow-lg shadow-emerald-500/20 mx-auto flex items-center justify-center text-3xl font-bold text-slate-950 overflow-hidden">
+                <!-- Puedes cambiar este SVG por una etiqueta <img src="tu-foto.jpg" alt="aletss" class="w-full h-full object-cover"> cuando tengas tu foto -->
+                <span class="tracking-tighter">A</span>
+            </div>
+            <span class="absolute bottom-0 right-0 w-5 h-5 bg-emerald-500 border-2 border-slate-950 rounded-full flex items-center justify-center text-[10px] text-slate-950">
+                <i class="fa-solid fa-check text-[9px]"></i>
+            </span>
+        </div>
+        
+        <h1 class="text-2xl font-bold tracking-tight text-white mb-2">aletss</h1>
+        
+        <!-- Bio orientada al valor -->
+        <p class="text-sm text-slate-400 leading-relaxed max-w-xs mx-auto">
+            Data Scientist & Builder. Creo herramientas web prácticas para tomar mejores decisiones de compra y optimizar el día a día.
+        </p>
+
+        <!-- Enlaces de contacto rápido -->
+        <div class="flex items-center justify-center gap-3 mt-5">
+            <a href="https://github.com/aletss" target="_blank" rel="noopener noreferrer" 
+               class="w-10 h-10 rounded-full bg-slate-900 border border-slate-800 hover:border-slate-700 flex items-center justify-center text-slate-400 hover:text-white transition-all hover:scale-105">
+                <i class="fa-brands fa-github text-sm"></i>
+            </a>
+            <!-- Puedes añadir o descomentar redes adicionales aquí -->
+            <!-- 
+            <a href="https://linkedin.com/in/tu-usuario" target="_blank" rel="noopener noreferrer" 
+               class="w-10 h-10 rounded-full bg-slate-900 border border-slate-800 hover:border-slate-700 flex items-center justify-center text-slate-400 hover:text-white transition-all hover:scale-105">
+                <i class="fa-brands fa-linkedin-in text-sm"></i>
+            </a>
+            -->
+            <a href="mailto:tu-correo@example.com" 
+               class="w-10 h-10 rounded-full bg-slate-900 border border-slate-800 hover:border-slate-700 flex items-center justify-center text-slate-400 hover:text-white transition-all hover:scale-105">
+                <i class="fa-solid fa-envelope text-sm"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Links Container (Mobile First) -->
+    <main class="w-full max-w-md mx-auto px-6 py-2 flex-grow space-y-4">
+        
+        <!-- Link 1: Precios de Frutas y Verduras -->
+        <a href="https://aletss.github.io/precios_verdura/" target="_blank" rel="noopener noreferrer" 
+           class="group relative flex items-center p-4 bg-slate-900/90 hover:bg-slate-900 border border-slate-800 hover:border-emerald-500/50 rounded-2xl transition-all duration-300 shadow-sm hover:shadow-lg hover:shadow-emerald-500/5 hover:-translate-y-0.5 active:scale-[0.98]">
+            <div class="w-12 h-12 rounded-xl bg-emerald-500/10 group-hover:bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl transition-colors mr-4 shrink-0">
+                <i class="fa-solid fa-carrot"></i>
+            </div>
+            <div class="flex-grow min-w-0 pr-2">
+                <div class="flex items-center gap-2 mb-0.5">
+                    <h2 class="text-sm font-semibold text-slate-100 group-hover:text-emerald-400 transition-colors truncate">Precios de Frutas y Verduras</h2>
+                    <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 font-medium shrink-0">App</span>
+                </div>
+                <p class="text-xs text-slate-400 leading-relaxed line-clamp-2">Consulta precios actualizados y calcula el costo real de tu mandado antes de ir al súper.</p>
+            </div>
+            <div class="text-slate-600 group-hover:text-emerald-400 transition-all duration-300 transform group-hover:translate-x-0.5 ml-auto shrink-0">
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </div>
+        </a>
+
+        <!-- Link 2: Comparador de Precios -->
+        <a href="https://aletss.github.io/price_comparison/" target="_blank" rel="noopener noreferrer" 
+           class="group relative flex items-center p-4 bg-slate-900/90 hover:bg-slate-900 border border-slate-800 hover:border-blue-500/50 rounded-2xl transition-all duration-300 shadow-sm hover:shadow-lg hover:shadow-blue-500/5 hover:-translate-y-0.5 active:scale-[0.98]">
+            <div class="w-12 h-12 rounded-xl bg-blue-500/10 group-hover:bg-blue-500/20 text-blue-400 flex items-center justify-center text-xl transition-colors mr-4 shrink-0">
+                <i class="fa-solid fa-scale-balanced"></i>
+            </div>
+            <div class="flex-grow min-w-0 pr-2">
+                <div class="flex items-center gap-2 mb-0.5">
+                    <h2 class="text-sm font-semibold text-slate-100 group-hover:text-blue-400 transition-colors truncate">Comparador de Precios</h2>
+                    <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-blue-500/10 text-blue-400 font-medium shrink-0">App</span>
+                </div>
+                <p class="text-xs text-slate-400 leading-relaxed line-clamp-2">Analiza y compara opciones de productos para encontrar siempre la mejor relación costo-beneficio.</p>
+            </div>
+            <div class="text-slate-600 group-hover:text-blue-400 transition-all duration-300 transform group-hover:translate-x-0.5 ml-auto shrink-0">
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </div>
+        </a>
+
+        <!-- Link 3: Blog Personal -->
+        <a href="https://aletss.github.io/blog/" target="_blank" rel="noopener noreferrer" 
+           class="group relative flex items-center p-4 bg-slate-900/90 hover:bg-slate-900 border border-slate-800 hover:border-purple-500/50 rounded-2xl transition-all duration-300 shadow-sm hover:shadow-lg hover:shadow-purple-500/5 hover:-translate-y-0.5 active:scale-[0.98]">
+            <div class="w-12 h-12 rounded-xl bg-purple-500/10 group-hover:bg-purple-500/20 text-purple-400 flex items-center justify-center text-xl transition-colors mr-4 shrink-0">
+                <i class="fa-solid fa-blog"></i>
+            </div>
+            <div class="flex-grow min-w-0 pr-2">
+                <div class="flex items-center gap-2 mb-0.5">
+                    <h2 class="text-sm font-semibold text-slate-100 group-hover:text-purple-400 transition-colors truncate">Blog Personal</h2>
+                    <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-purple-500/10 text-purple-400 font-medium shrink-0">Blog</span>
+                </div>
+                <p class="text-xs text-slate-400 leading-relaxed line-clamp-2">Notas sobre ciencia de datos, automatización, proyectos independientes y aprendizaje continuo.</p>
+            </div>
+            <div class="text-slate-600 group-hover:text-purple-400 transition-all duration-300 transform group-hover:translate-x-0.5 ml-auto shrink-0">
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </div>
+        </a>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full max-w-md mx-auto px-6 py-8 text-center text-xs text-slate-500">
+        <p>© 2026 aletss. Hecho con simplicidad.</p>
+    </footer>
+
+</body>
+</html>
